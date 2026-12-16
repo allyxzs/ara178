@@ -1,0 +1,9 @@
+{
+  "referencia": "2026-12-16",
+  "comodos": [
+    {"comodo": "cozinha", "feitas": {"filtro-coifa": "2026-11-20", "geladeira-borracha": "2026-10-01", "ralo-pia": "2026-09-10", "fogao-bocas": "2026-12-01"}},
+    {"comodo": "banheiro", "feitas": {"rejunte": "2026-06-01", "ralo-box": "2026-12-10", "caixa-descarga": "2026-08-15"}},
+    {"comodo": "geral", "feitas": {"extintor": "2026-09-01", "caixa-agua": "2026-05-20"}}
+  ],
+  "sintomas": ["ralo-lento"]
+}
