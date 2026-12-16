@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="478" viewBox="0 0 880 478">
+<rect width="100%" height="100%" fill="#171512"/>
+<text x="36" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f5ead6">ARA 178 · Casa &amp; Manutenção</text>
+<text x="36" y="72" font-family="sans-serif" font-size="15" fill="#b8a888">Nota por cômodo da casa de demonstração (referência 2026-12-16) · nota da casa 49/100</text>
+<text x="36" y="120" font-family="sans-serif" font-size="16" fill="#f5ead6">Cozinha</text>
+<rect x="210" y="96" width="520" height="26" rx="13" fill="#2a251c"/>
+<rect x="210" y="96" width="312" height="26" rx="13" fill="#ffb020"/>
+<text x="748" y="116" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffb020">60</text>
+<text x="36" y="172" font-family="sans-serif" font-size="16" fill="#f5ead6">Banheiro</text>
+<rect x="210" y="148" width="520" height="26" rx="13" fill="#2a251c"/>
+<rect x="210" y="148" width="130" height="26" rx="13" fill="#ff5a3c"/>
+<text x="748" y="168" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffb020">25</text>
+<text x="36" y="224" font-family="sans-serif" font-size="16" fill="#f5ead6">Sala</text>
+<rect x="210" y="200" width="520" height="26" rx="13" fill="#2a251c"/>
+<rect x="210" y="200" width="291" height="26" rx="13" fill="#ffb020"/>
+<text x="748" y="220" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffb020">56</text>
+<text x="36" y="276" font-family="sans-serif" font-size="16" fill="#f5ead6">Quarto</text>
+<rect x="210" y="252" width="520" height="26" rx="13" fill="#2a251c"/>
+<rect x="210" y="252" width="520" height="26" rx="13" fill="#ffd166"/>
+<text x="748" y="272" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffb020">100</text>
+<text x="36" y="328" font-family="sans-serif" font-size="16" fill="#f5ead6">Área de serviço</text>
+<rect x="210" y="304" width="520" height="26" rx="13" fill="#2a251c"/>
+<rect x="210" y="304" width="171" height="26" rx="13" fill="#ff5a3c"/>
+<text x="748" y="324" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffb020">33</text>
+<text x="36" y="380" font-family="sans-serif" font-size="16" fill="#f5ead6">Casa toda</text>
+<rect x="210" y="356" width="520" height="26" rx="13" fill="#2a251c"/>
+<rect x="210" y="356" width="130" height="26" rx="13" fill="#ff5a3c"/>
+<text x="748" y="376" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffb020">25</text>
+<text x="36" y="454" font-family="sans-serif" font-size="13" fill="#8a7c5f">Eletricidade, gás e estrutura: sempre profissional. Gerado pelo comando grafico do ara178.</text>
+</svg>
